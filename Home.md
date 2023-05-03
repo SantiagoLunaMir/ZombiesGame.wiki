@@ -1,1 +1,1 @@
-Welcome to the ZombiesGame wiki!
+¡Bienvenidos a la Wiki de Requiem!
