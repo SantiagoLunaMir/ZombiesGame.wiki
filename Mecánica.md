@@ -1,3 +1,4 @@
+![](https://github.com/SantiagoLunaMir/ZombiesGame/blob/main/images/requiem_logo2.png)
 # Mecánica
 ### ¿Cuáles son los objetivos a seguir?
 * El objetivo a corto plazo es eliminar a cualquier amenaza que se interponga.
